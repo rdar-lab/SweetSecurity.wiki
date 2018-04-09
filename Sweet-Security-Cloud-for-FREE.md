@@ -1,3 +1,9 @@
+This page will guide how to migrate to minimal working sweet security system with minimal cost and maximum performance. 
+
+Implementation principles:
+1. Using hosted ELK solutions to show and alert on the BroIDS logs
+2. Minimal managemnt console to control the devices
+
 Changes required for that:
 1. Install normally (RPI + SMALL instance in GCP)
 2. Change logstash to send data to a free ELK service (for example logz.io)
