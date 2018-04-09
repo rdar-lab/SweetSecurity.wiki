@@ -1,1 +1,1 @@
-Welcome to the SweetSecurity wiki!
+See: https://github.com/black-zone-1000/SweetSecurity/wiki/Sweet-Security-Cloud-for-FREE
